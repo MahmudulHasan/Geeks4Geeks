@@ -1,0 +1,28 @@
+# Floyd's triangle
+
+## Idea
+
+Print rows of increasing length, filled with consecutive numbers.
+
+## How the code works
+
+1. `count` is the next number to print, starting at 1.
+2. The outer loop makes `n` rows.
+3. Row `r` prints `r + 1` numbers, increasing `count` each time.
+4. `println()` ends the row.
+
+Example: `n = 3` →
+```
+1
+2 3
+4 5 6
+```
+
+## Complexity
+
+- **Time:** **O(n²)**: the triangle holds n(n+1)/2 numbers, and all must be printed.
+- **Space:** **O(1)**.
+
+## What can be better
+
+The complexity cannot improve. For large `n`, collecting each row in a `StringBuilder` and printing once is faster than many `print` calls.
