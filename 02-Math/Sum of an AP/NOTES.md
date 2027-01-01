@@ -14,8 +14,10 @@ Example: `n=5, a=1, d=3` → 1+4+7+10+13 = 35.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because one step per term.
+- **Space: O(1)**, because two running values.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

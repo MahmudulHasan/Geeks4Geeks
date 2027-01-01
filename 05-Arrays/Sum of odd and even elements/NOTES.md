@@ -14,8 +14,10 @@ Example: `n = 5` → `[9, 6]`.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because the loop runs from 1 to n.
+- **Space: O(1)**, because two sums.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

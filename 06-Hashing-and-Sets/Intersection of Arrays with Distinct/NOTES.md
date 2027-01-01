@@ -14,8 +14,10 @@ Example: `[89,24,75]` and `[89,2,4]` → 1.
 
 ## Complexity
 
-- **Time:** **O(n + m)**.
-- **Space:** **O(n + m)**.
+- **Time: O(n + m)**, because building the set reads `a`, filtering reads `b`.
+- **Space: O(n + m)**, because the set holds `a` and the new array holds the matches.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

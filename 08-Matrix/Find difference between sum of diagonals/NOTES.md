@@ -14,8 +14,10 @@ Example: `[[1,2,3],[4,5,6],[7,8,9]]` → 15 and 15 → 0.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because one loop picks one cell from each diagonal per row, without reading the other cells.
+- **Space: O(1)**, because two sums.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

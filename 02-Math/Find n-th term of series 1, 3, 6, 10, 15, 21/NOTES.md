@@ -20,8 +20,10 @@ Example: `n = 4` → 4×5/2 = 10.
 
 ## Complexity
 
-- **Time:** **O(1)**.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because one formula.
+- **Space: O(1)**, because no extra storage.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

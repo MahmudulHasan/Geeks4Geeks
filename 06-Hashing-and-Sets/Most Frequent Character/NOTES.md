@@ -14,8 +14,10 @@ Example: `"output"` → `t` and `u` tie → `t`.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**: 26 slots.
+- **Time: O(n)**, because one pass to count, then 26 fixed steps.
+- **Space: O(1)**, because always 26 counters.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

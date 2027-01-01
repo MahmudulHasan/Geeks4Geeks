@@ -13,8 +13,10 @@ Example: `(48, 18)` → `(18, 12)` → `(12, 6)` → `(6, 0)` → 6.
 
 ## Complexity
 
-- **Time:** **O(log min(a, b))**.
-- **Space:** **O(1)**.
+- **Time: O(log min(a, b))**, because the remainder shrinks quickly: every two steps it at least halves.
+- **Space: O(1)**, because only two or three variables.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

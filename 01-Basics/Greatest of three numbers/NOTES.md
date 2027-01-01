@@ -14,8 +14,10 @@ Example: `10, 3, 2` → 10.
 
 ## Complexity
 
-- **Time:** **O(1)**.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because a few comparisons.
+- **Space: O(1)**, because no extra storage.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

@@ -14,8 +14,10 @@ Example: (0,0) and (2,-2) → √8 = 2.83 → 3.
 
 ## Complexity
 
-- **Time:** **O(1)**.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because a few arithmetic steps and one square root.
+- **Space: O(1)**, because no extra storage.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

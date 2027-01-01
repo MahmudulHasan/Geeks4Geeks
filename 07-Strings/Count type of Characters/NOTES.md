@@ -16,8 +16,10 @@ The older attempt inside `/* ... */` is not run.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because each character is tested once.
+- **Space: O(1)**, because four counters.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

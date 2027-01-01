@@ -14,8 +14,10 @@ Example: 36 → 6² = 36 → 1. 35 → 5² = 25 → 0.
 
 ## Complexity
 
-- **Time:** **O(1)**.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because one square root and one power, treated as single operations.
+- **Space: O(1)**, because two variables.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

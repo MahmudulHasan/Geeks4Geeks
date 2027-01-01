@@ -13,8 +13,10 @@ Example: `100, 20, 2` → `"40.00"`.
 
 ## Complexity
 
-- **Time:** **O(1)**.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because a fixed formula.
+- **Space: O(1)**, because one short string.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

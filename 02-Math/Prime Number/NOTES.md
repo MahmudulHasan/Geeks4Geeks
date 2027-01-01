@@ -16,8 +16,10 @@ Example: 29 is not divisible by 2, 3, 4 or 5 → true.
 
 ## Complexity
 
-- **Time:** **O(√n)**.
-- **Space:** **O(1)**.
+- **Time: O(√n)**, because only numbers up to the square root are tried; for n near 1,000,000,000 that is about 31,600 steps.
+- **Space: O(1)**, because only the loop variable.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

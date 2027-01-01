@@ -13,8 +13,10 @@ Example: `[10,11,1,2,3]` → `[1,10,3,1,3]`.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(n)** for the new array.
+- **Time: O(n)**, because one XOR per element.
+- **Space: O(n)**, because a new array of the same size.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

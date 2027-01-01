@@ -25,8 +25,10 @@ Example: `n=3, a=3, r=2` → 3 + 6 + 12 = 21.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because one step per term.
+- **Space: O(1)**, because the current term and the total.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

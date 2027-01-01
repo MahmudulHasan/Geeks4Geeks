@@ -14,8 +14,10 @@ Example: `"characters"` and `"alphabets"` → `"bclpr"`.
 
 ## Complexity
 
-- **Time:** **O(n + m)**: sorting at most 26 letters is constant.
-- **Space:** **O(1)**: at most 26 letters.
+- **Time: O(n + m)**, because reading both strings; checking and sorting at most 26 letters is constant.
+- **Space: O(1)**, because each set holds at most 26 letters.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

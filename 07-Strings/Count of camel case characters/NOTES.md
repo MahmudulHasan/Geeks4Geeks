@@ -14,8 +14,10 @@ Example: `"ckjkUUYII"` → 5.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(n)** for the lowercase copy.
+- **Time: O(n)**, because one pass to lowercase and one to compare.
+- **Space: O(n)**, because the lowercase copy.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

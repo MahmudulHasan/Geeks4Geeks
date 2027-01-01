@@ -14,8 +14,10 @@ Example: `l=2, b=3, h=5` → `[62, 30]`.
 
 ## Complexity
 
-- **Time:** **O(1)**.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because two formulas.
+- **Space: O(1)**, because an array of two numbers.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

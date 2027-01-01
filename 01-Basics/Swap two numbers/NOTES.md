@@ -14,8 +14,10 @@ Example: `13, 9` → a=22, b=13, a=9 → `[9, 13]`.
 
 ## Complexity
 
-- **Time:** **O(1)**.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because three arithmetic steps.
+- **Space: O(1)**, because no temporary variable; the returned array has two items.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

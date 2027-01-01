@@ -14,8 +14,10 @@ Example: `[90,100,78,89,67]` → sorted, middle is 89.
 
 ## Complexity
 
-- **Time:** **O(n log n)**.
-- **Space:** **O(1)** extra, apart from what the sort uses internally.
+- **Time: O(n log n)**, because sorting is the slow part; picking the middle is instant.
+- **Space: O(1)**, because sorting happens in the same array (it may use some internal memory).
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

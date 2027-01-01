@@ -14,8 +14,10 @@ Example: `"welcome"` → `"wlcm"`.
 
 ## Complexity
 
-- **Time:** **O(n)**: checking five vowels is constant.
-- **Space:** **O(n)**.
+- **Time: O(n)**, because each character is checked against 5 vowels, a fixed cost.
+- **Space: O(n)**, because the character arrays and result string.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

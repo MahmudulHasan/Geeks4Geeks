@@ -25,8 +25,10 @@ Example: 2446 → only 2 divides it → 1.
 
 ## Complexity
 
-- **Time:** **O(d)**, where d is the number of digits.
-- **Space:** **O(1)**.
+- **Time: O(d)**, because one step per digit (a number n has about log₁₀ n digits).
+- **Space: O(1)**, because a few variables.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

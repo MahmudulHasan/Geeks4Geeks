@@ -14,8 +14,10 @@ Example: `"101"` → true. `"75"` → false.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because each character is checked once; it stops early on a bad one.
+- **Space: O(1)**, because only the index.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

@@ -14,8 +14,10 @@ Example: `["flower","flow","flight"]` → `fl`.
 
 ## Complexity
 
-- **Time:** About **O(S + L²)** typically (S = total characters, L = first word length). It can be worse, because `indexOf` searches the whole word.
-- **Space:** **O(L)**.
+- **Time: O(S + L²)**, because words are read to find the prefix (S = all characters), and each cut copies and compares it again, up to L times. `indexOf` can search a whole word, so the worst case is higher.
+- **Space: O(L)**, because only the shrinking prefix.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

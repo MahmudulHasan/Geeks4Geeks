@@ -14,8 +14,10 @@ Example: `[[1,0,1],[-8,9,-2]]` → 1.
 
 ## Complexity
 
-- **Time:** **O(N × M)**.
-- **Space:** **O(1)**.
+- **Time: O(N × M)**, because every cell is added once.
+- **Space: O(1)**, because one running sum.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

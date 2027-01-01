@@ -13,8 +13,10 @@ Example: 23 → 5.
 
 ## Complexity
 
-- **Time:** **O(d)** for d digits.
-- **Space:** **O(d)**.
+- **Time: O(d)**, because one step per digit.
+- **Space: O(d)**, because the string and array of digits.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

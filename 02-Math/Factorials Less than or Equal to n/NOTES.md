@@ -14,8 +14,10 @@ Example: `n = 20` → `[1, 2, 6]`.
 
 ## Complexity
 
-- **Time:** **O(k)**, where k is the number of factorials up to n (fewer than 20 here).
-- **Space:** **O(k)** for the result.
+- **Time: O(k)**, because the loop runs once for each factorial up to n; factorials grow so fast that k stays below 20.
+- **Space: O(k)**, because the result holds those k numbers.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

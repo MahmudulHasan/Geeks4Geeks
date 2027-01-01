@@ -13,8 +13,10 @@ Example: `{1,2,3,4,5}` → 120.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because one multiplication per element.
+- **Space: O(1)**, because one running product.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

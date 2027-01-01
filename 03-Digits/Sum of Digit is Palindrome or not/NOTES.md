@@ -14,8 +14,10 @@ Example: 56 → 11 → true. 98 → 17 → false.
 
 ## Complexity
 
-- **Time:** **O(d)** for d digits.
-- **Space:** **O(d)** for the digit array.
+- **Time: O(d)**, because splitting, adding and reversing each take one step per digit.
+- **Space: O(d)**, because the digit array.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 
