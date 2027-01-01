@@ -12,8 +12,8 @@ Example: `"geeks"` → `"GEEKS"`.
 
 ## Complexity
 
-- **Time: O(n)**, because each letter is converted once.
-- **Space: O(n)**, because a new string.
+- **Time: O(n)**: Each letter is converted once.
+- **Space: O(n)**: A new string.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

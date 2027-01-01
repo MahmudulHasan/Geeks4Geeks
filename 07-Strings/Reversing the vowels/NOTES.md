@@ -15,8 +15,8 @@ Example: `"practice"` → vowels a, i, e become e, i, a → `"prectica"`.
 
 ## Complexity
 
-- **Time: O(n)**, because the two pointers together cross the string once.
-- **Space: O(n)**, because the character array.
+- **Time: O(n)**: The two pointers together cross the string once.
+- **Space: O(n)**: The character array.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

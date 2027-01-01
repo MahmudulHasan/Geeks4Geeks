@@ -12,8 +12,8 @@ Example: `n = 2` → 5.
 
 ## Complexity
 
-- **Time: O(1)**, because at most six comparisons.
-- **Space: O(1)**, because no extra storage.
+- **Time: O(1)**: At most six comparisons.
+- **Space: O(1)**: No extra storage.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

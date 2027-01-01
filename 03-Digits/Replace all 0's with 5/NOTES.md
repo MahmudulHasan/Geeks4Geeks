@@ -14,8 +14,8 @@ Example: 1004 → `["1","","4"]` → `"1554"`.
 
 ## Complexity
 
-- **Time: O(d)**, because converting, splitting and joining each handle every digit once.
-- **Space: O(d)**, because the string pieces.
+- **Time: O(d)**: Converting, splitting and joining each handle every digit once.
+- **Space: O(d)**: The string pieces.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

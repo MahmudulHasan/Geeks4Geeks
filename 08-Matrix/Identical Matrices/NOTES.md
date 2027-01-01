@@ -12,8 +12,8 @@ Compare the two matrices cell by cell.
 
 ## Complexity
 
-- **Time: O(n²)**, because all n × n cells may be compared.
-- **Space: O(1)**, because only the indexes.
+- **Time: O(n²)**: All n × n cells may be compared.
+- **Space: O(1)**: Only the indexes.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

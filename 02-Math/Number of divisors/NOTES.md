@@ -13,8 +13,8 @@ Example: `N = 6` → 3 and 6 → 2.
 
 ## Complexity
 
-- **Time: O(n)**, because every number from 1 to N is tried.
-- **Space: O(1)**, because only a counter.
+- **Time: O(n)**: Every number from 1 to N is tried.
+- **Space: O(1)**: Only a counter.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

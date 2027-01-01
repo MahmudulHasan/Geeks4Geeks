@@ -14,8 +14,8 @@ Example: `[90,80,100]` → 90 > 80 → false.
 
 ## Complexity
 
-- **Time: O(n)**, because one comparison per neighbouring pair; it stops early if unsorted.
-- **Space: O(1)**, because only the index.
+- **Time: O(n)**: One comparison per neighbouring pair; it stops early if unsorted.
+- **Space: O(1)**: Only the index.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

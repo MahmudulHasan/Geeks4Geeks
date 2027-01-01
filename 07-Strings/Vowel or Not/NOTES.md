@@ -13,8 +13,8 @@ Example: `'A'` → `"YES"`.
 
 ## Complexity
 
-- **Time: O(1)**, because one character and five comparisons.
-- **Space: O(1)**, because one lowercase letter.
+- **Time: O(1)**: One character and five comparisons.
+- **Space: O(1)**: One lowercase letter.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

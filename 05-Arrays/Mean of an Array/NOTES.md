@@ -13,8 +13,8 @@ Example: `[1,3,4,2,6,5,8,7]` → 36 / 8 → 4.
 
 ## Complexity
 
-- **Time: O(n)**, because every element is added once.
-- **Space: O(1)**, because one running sum.
+- **Time: O(n)**: Every element is added once.
+- **Space: O(1)**: One running sum.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

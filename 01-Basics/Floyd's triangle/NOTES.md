@@ -20,8 +20,8 @@ Example: `n = 3` →
 
 ## Complexity
 
-- **Time: O(n²)**, because row r prints r numbers, so the total is 1+2+...+n = n(n+1)/2.
-- **Space: O(1)**, because only loop variables and `count`.
+- **Time: O(n²)**: Row r prints r numbers, so the total is 1+2+...+n = n(n+1)/2.
+- **Space: O(1)**: Only loop variables and `count`.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

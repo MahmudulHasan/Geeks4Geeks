@@ -15,8 +15,8 @@ Example: 192 → `192384576` → true.
 
 ## Complexity
 
-- **Time: O(d)**, because building and checking the joined string touches each digit once. Only 3-digit numbers can give exactly 9 digits.
-- **Space: O(d)**, because the strings and set hold those digits.
+- **Time: O(d)**: Building and checking the joined string touches each digit once. Only 3-digit numbers can give exactly 9 digits.
+- **Space: O(d)**: The strings and set hold those digits.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

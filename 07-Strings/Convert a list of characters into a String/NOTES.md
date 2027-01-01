@@ -12,8 +12,8 @@ Example: `['g','e','e','k']` → `"geek"`.
 
 ## Complexity
 
-- **Time: O(n)**, because each character is copied once.
-- **Space: O(n)**, because the new string.
+- **Time: O(n)**: Each character is copied once.
+- **Space: O(n)**: The new string.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

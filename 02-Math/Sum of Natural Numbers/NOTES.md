@@ -13,8 +13,8 @@ Example: 5 → 15.
 
 ## Complexity
 
-- **Time: O(n)**, because one addition per number up to n.
-- **Space: O(1)**, because one running sum.
+- **Time: O(n)**: One addition per number up to n.
+- **Space: O(1)**: One running sum.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

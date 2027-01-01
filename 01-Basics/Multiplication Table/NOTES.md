@@ -13,8 +13,8 @@ Example: `N = 9` → `[9, 18, 27, ..., 90]`.
 
 ## Complexity
 
-- **Time: O(1)**, because the loop always runs 10 times.
-- **Space: O(1)**, because the array always has 10 items.
+- **Time: O(1)**: The loop always runs 10 times.
+- **Space: O(1)**: The array always has 10 items.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

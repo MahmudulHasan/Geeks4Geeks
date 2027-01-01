@@ -14,8 +14,8 @@ Example: `[1,2,3,2,3,1,3]` → 3.
 
 ## Complexity
 
-- **Time: O(n)**, because each element is XORed once.
-- **Space: O(1)**, because one variable.
+- **Time: O(n)**: Each element is XORed once.
+- **Space: O(1)**: One variable.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

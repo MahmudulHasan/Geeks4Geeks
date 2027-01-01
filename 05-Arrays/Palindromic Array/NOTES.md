@@ -14,8 +14,8 @@ Example: `[111,222,333]` → true. `[121,131,20]` → false.
 
 ## Complexity
 
-- **Time: O(n × d)**, because each of n numbers (d digits) is converted and reversed.
-- **Space: O(d)**, because only the strings of the current number.
+- **Time: O(n × d)**: Each of n numbers (d digits) is converted and reversed.
+- **Space: O(d)**: Only the strings of the current number.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

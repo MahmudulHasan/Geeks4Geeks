@@ -13,8 +13,8 @@ Example: `[1,2,2,1]` → true. `[1,2,3]` → false.
 
 ## Complexity
 
-- **Time: O(n)**, because one pass to copy and one to compare.
-- **Space: O(n)**, because `newArr` is a full copy.
+- **Time: O(n)**: One pass to copy and one to compare.
+- **Space: O(n)**: `newArr` is a full copy.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

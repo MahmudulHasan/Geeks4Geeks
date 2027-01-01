@@ -13,8 +13,8 @@ Example: `[1,2,3,4]` → `[1,3]`.
 
 ## Complexity
 
-- **Time: O(n)**, because every index is checked.
-- **Space: O(n)**, because about n/2 elements are copied, and n/2 still grows like n.
+- **Time: O(n)**: Every index is checked.
+- **Space: O(n)**: About n/2 elements are copied, and n/2 still grows like n.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

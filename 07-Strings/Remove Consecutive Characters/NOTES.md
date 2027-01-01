@@ -16,8 +16,8 @@ Example: `"aabb"` → `"ab"`.
 
 ## Complexity
 
-- **Time: O(n)**, because the regular expression moves through the string once.
-- **Space: O(n)**, because the new string.
+- **Time: O(n)**: The regular expression moves through the string once.
+- **Space: O(n)**: The new string.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

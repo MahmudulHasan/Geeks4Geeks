@@ -14,8 +14,8 @@ Example: `"hellogeeks"` → `l`.
 
 ## Complexity
 
-- **Time: O(n)**, because one pass, with constant-time set lookups; it stops at the first repeat.
-- **Space: O(1)**, because only 26 lowercase letters can be stored.
+- **Time: O(n)**: One pass, with constant-time set lookups; it stops at the first repeat.
+- **Space: O(1)**: Only 26 lowercase letters can be stored.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

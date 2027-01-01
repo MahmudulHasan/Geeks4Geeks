@@ -14,8 +14,8 @@ Example: `[1,1,2]` and `[2,3]` → `[1,2,3]`.
 
 ## Complexity
 
-- **Time: O((n + m) log(n + m))**, because the set is built in n+m steps, then sorting the distinct values is the slow part.
-- **Space: O(n + m)**, because the joined array and set.
+- **Time: O((n + m) log(n + m))**: The set is built in n+m steps, then sorting the distinct values is the slow part.
+- **Space: O(n + m)**: The joined array and set.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

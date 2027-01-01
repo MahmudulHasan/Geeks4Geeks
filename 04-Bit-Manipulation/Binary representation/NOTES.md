@@ -13,8 +13,8 @@ Example: 2 → `000000000000000000000000000010`.
 
 ## Complexity
 
-- **Time: O(1)**, because the input is at most 10⁹ and the output is always 30 characters. In general conversion takes O(log N).
-- **Space: O(1)**, because a fixed 30-character string.
+- **Time: O(1)**: The input is at most 10⁹ and the output is always 30 characters. In general conversion takes O(log N).
+- **Space: O(1)**: A fixed 30-character string.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

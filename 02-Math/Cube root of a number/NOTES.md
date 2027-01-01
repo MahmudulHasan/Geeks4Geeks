@@ -13,8 +13,8 @@ Example: 27 → 3. 30 → 3.
 
 ## Complexity
 
-- **Time: O(1)**, because one cube root call.
-- **Space: O(1)**, because no extra storage.
+- **Time: O(1)**: One cube root call.
+- **Space: O(1)**: No extra storage.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

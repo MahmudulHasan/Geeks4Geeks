@@ -13,8 +13,8 @@ Example: `5, 3` → 2. `5, 10` → 5.
 
 ## Complexity
 
-- **Time: O(1)**, because one comparison and one operation.
-- **Space: O(1)**, because no extra storage.
+- **Time: O(1)**: One comparison and one operation.
+- **Space: O(1)**: No extra storage.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

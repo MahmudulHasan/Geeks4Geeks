@@ -13,8 +13,8 @@ Example: 15 → `"odd"`, 44 → `"even"`.
 
 ## Complexity
 
-- **Time: O(1)**, because one remainder check.
-- **Space: O(1)**, because no extra storage.
+- **Time: O(1)**: One remainder check.
+- **Space: O(1)**: No extra storage.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

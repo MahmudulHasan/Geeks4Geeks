@@ -24,8 +24,8 @@ Using `>` (not `>=`) keeps the first of equal-length names.
 
 ## Complexity
 
-- **Time: O(n)**, because each name's length is compared once.
-- **Space: O(1)**, because only a reference to the best name.
+- **Time: O(n)**: Each name's length is compared once.
+- **Space: O(1)**: Only a reference to the best name.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

@@ -15,8 +15,8 @@ Example: 200 → `"002"` → 2.
 
 ## Complexity
 
-- **Time: O(d²)**, because copying is d steps, but each `shift()` moves the remaining items, up to d times.
-- **Space: O(d)**, because the digit arrays.
+- **Time: O(d²)**: Copying is d steps, but each `shift()` moves the remaining items, up to d times.
+- **Space: O(d)**: The digit arrays.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 
